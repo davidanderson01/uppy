@@ -11,6 +11,6 @@
   "dependencies": {
     "chalk": "^5.0.0",
     "dedent": "^1.0.0",
-    "glob": "^8.0.0"
+    "glob": "^9.0.0"
   }
 }
